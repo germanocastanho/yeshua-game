@@ -12,7 +12,7 @@ godot
 | --- | --- | --- |
 | Move | A/D or arrows | D-pad or left stick |
 | Jump | Space, W, Up, or Z | A |
-| Use the gift | E, X, F, or Enter | X, B, or Y |
+| Use the gift | E | B |
 
 Do not show this table to testers.
 
