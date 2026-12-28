@@ -1,7 +1,8 @@
 # Yeshua: O Filho do Homem
 
-Um jogo sobre a vida inteira de Jesus, contada como mito: ele nasce perseguido,
-reúne poder, abre mão de tudo na Paixão e retorna em glória no Apocalipse. É um
-metroidvania 2D em que cada milagre abre um caminho no mapa, ninguém é morto e
-vencer também significa perder. Está em desenvolvimento, em Godot 4.8, por uma
-única pessoa. A visão completa do projeto está em [DESIGN.md](docs/DESIGN.md).
+A game about the greatest story ever told, played as the myth it has always been!
+Born hunted, Yeshua calms storms, walks on water, and calls the dead out of their
+tombs. Then comes the Passion, and you must give up every power you have earned,
+one by one, before returning in glory to a world transformed by Revelation. A 2D
+metroidvania where no one is killed, everyone can be freed, and losing it all is
+how you win. Now in early development with Godot 4.8: [see the full vision](docs/DESIGN.md).
