@@ -8,10 +8,18 @@
 
 config_version=5
 
+[addons]
+
+metroidvania_system/settings_file="res://metsys_settings.tres"
+
 [application]
 
 config/name="Yeshua: O Filho do Homem"
 config/features=PackedStringArray("4.8")
+
+[autoload]
+
+MetSys="*res://addons/MetroidvaniaSystem/Nodes/Singleton.tscn"
 
 [display]
 
@@ -21,6 +29,10 @@ window/size/window_width_override=1280
 window/size/window_height_override=720
 window/stretch/mode="viewport"
 window/stretch/scale_mode="integer"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/MetroidvaniaSystem/EditorExtension/plugin.cfg", "res://addons/MetroidvaniaSystem/plugin.cfg", "res://addons/gut/plugin.cfg")
 
 [input]
 
