@@ -30,8 +30,12 @@ func test_wind_blocks_the_end_without_the_gift() -> void:
 
 func test_gift_room_holds_the_player_until_the_gift_is_used() -> void:
 	await _reach_gift_room()
+	var hint: Label = _game.map.get_node("GiftHint")
+	assert_false(hint.visible)
 	await _walk_to("gift", 264.0)
 	assert_true(Gifts.has(Gifts.Gift.CALM_STORM))
+	assert_true(hint.visible)
+	assert_string_contains(tr(hint.text), "pressione 'E'")
 	Input.action_press("move_left")
 	await wait_physics_frames(200)
 	assert_eq(_room(), "gift")

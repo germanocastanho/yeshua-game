@@ -254,6 +254,11 @@ use_gift={
 )]
 }
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://translations/text.pt_BR.translation")
+locale/fallback="pt_BR"
+
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0

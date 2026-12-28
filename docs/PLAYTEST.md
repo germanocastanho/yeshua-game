@@ -27,7 +27,7 @@ Do not show this table to testers.
 1. Start: two obstacles that require jumping.
 2. Hub: strong wind blocks the way east; a hole leads down.
 3. Climb: stairs with weak wind; the exit is at the bottom right.
-4. Gift: wind pushes the player in and blocks the way out until the gift is used.
+4. Gift: wind pushes the player in and blocks the way out until the gift is used. A hint names the key once the gift is taken.
 5. Back up the stairs, through the wind, to End: the gray block turns yellow.
 
 Silence lasts until the player leaves the room.

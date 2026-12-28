@@ -4,6 +4,7 @@
 [ext_resource type="TileSet" path="res://scenes/rooms/gray_box_tiles.tres" id="2_lpxwi"]
 [ext_resource type="PackedScene" path="res://scenes/wind/wind.tscn" id="3_hy2p5"]
 [ext_resource type="PackedScene" path="res://scenes/gift/gift_pickup.tscn" id="4_gk1o5"]
+[ext_resource type="PackedScene" path="res://scenes/gift/gift_hint.tscn" id="5_hint"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ml62"]
 size = Vector2(160, 144)
@@ -28,3 +29,9 @@ shape = SubResource("RectangleShape2D_4ml62")
 
 [node name="GiftPickup" parent="." unique_id=981424027 instance=ExtResource("4_gk1o5")]
 position = Vector2(264, 144)
+
+[node name="GiftHint" parent="." instance=ExtResource("5_hint")]
+offset_left = 16.0
+offset_top = 32.0
+offset_right = 304.0
+offset_bottom = 48.0

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c4hkvm6nucs8"]
+
+[ext_resource type="Script" path="res://scenes/gift/gift_hint.gd" id="1"]
+
+[node name="GiftHint" type="Label"]
+z_index = 1
+offset_right = 288.0
+offset_bottom = 16.0
+theme_override_font_sizes/font_size = 12
+text = "HINT_CALM_STORM"
+horizontal_alignment = 1
+script = ExtResource("1")
