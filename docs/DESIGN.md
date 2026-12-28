@@ -272,7 +272,7 @@ The vertical slice proves the game with one region, two gifts, and one encounter
 ### Technology
 
 - **Engine: Godot 4.8**, [stable since Dec 10, 2026](https://godotengine.org/news/release). GDScript's syntax is close to Python's, and the 2D editor is ready to use. With Pygame, a map editor, a camera, and animation would have to be built before the game.
-- **Map: [MetSys](https://github.com/KoBeWi/Metroidvania-System)**, MIT license, for Godot 4.6 or newer. Provides a grid map, room discovery, and object persistence. Validate with 4.8 in milestone 1.
+- **Map: [MetSys](https://github.com/KoBeWi/Metroidvania-System)**, MIT license, for Godot 4.6 or newer. Provides a grid map, room discovery, and object persistence. Validated with 4.8 in milestone 1; pinned to 1.6.1 (commit `6f84b06`, branch `4.8`) because `master` is being rewritten. Map cells are 320 × 176, since 180 is not a multiple of the 16 px tile.
 - **Art:** 320 × 180 screen with integer scaling (6x for 1080p), 16 × 16 tiles, 16 × 32 character, limited palette per region.
 - **Two states per room from day one:** `before` and `after`. Act V switches the room state; it does not create a copy. Postponing this decision means redoing the map.
 - **Gifts as data:** a single list of active gifts, queried by every scene. The Passion only removes items from it.
