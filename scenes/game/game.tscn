@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dmr63q04ffnns"]
+
+[ext_resource type="Script" path="res://scenes/game/game.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1")
+first_room = "res://scenes/rooms/start.tscn"
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(48, 144)

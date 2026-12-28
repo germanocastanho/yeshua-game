@@ -1,1 +1,15 @@
 0
+[0,0,0]
+1,0,0,0|||uid://bdu3ydxmjhcqv
+[1,0,0]
+-1,1,1,0|||uid://dnpq0hkmv82lj
+[2,0,0]
+1,0,-1,0|||uid://dnpq0hkmv82lj
+[1,1,0]
+0,-1,0,1|||uid://cwqum6e0jvvc5
+[1,2,0]
+1,0,0,-1|||uid://cwqum6e0jvvc5
+[2,2,0]
+0,0,1,0|||uid://nntvibgagr23
+[3,0,0]
+0,0,1,0|||uid://ccrkvj35m0ies

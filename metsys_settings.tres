@@ -1,4 +1,4 @@
-[gd_resource type="Resource" format=3]
+[gd_resource type="Resource" format=3 uid="uid://3scyhtboabee"]
 
 [ext_resource type="Script" path="res://addons/MetroidvaniaSystem/Scripts/Settings.gd" id="1"]
 [ext_resource type="Resource" path="res://addons/MetroidvaniaSystem/Themes/Exquisite/Theme.tres" id="2"]

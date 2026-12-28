@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bdhshe3splcjg"]
+
+[ext_resource type="Script" path="res://scenes/goal/goal.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(48, 96)
+
+[node name="Goal" type="Area2D"]
+script = ExtResource("1")
+
+[node name="Body" type="ColorRect" parent="."]
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+offset_bottom = 48.0
+color = Color(0.4, 0.4, 0.42, 1)
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")

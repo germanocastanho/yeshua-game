@@ -10,6 +10,7 @@ extends CharacterBody2D
 
 var wind: float = 0.0
 
+@onready var camera: Camera2D = $Camera
 @onready var _body: ColorRect = $Body
 
 
