@@ -23,6 +23,12 @@ godot
 
 Do not show this table to testers.
 
+Build for Windows, with the Godot 4.8 export template installed:
+
+```bash
+godot --headless --export-release Windows /path/to/Yeshua.exe
+```
+
 ## Route
 
 ### Before
