@@ -6,6 +6,7 @@ extends "res://addons/MetroidvaniaSystem/Template/Scripts/MetSysGame.gd"
 
 
 func _ready() -> void:
+	World.state = World.State.BEFORE
 	MetSys.reset_state()
 	MetSys.set_save_data()
 	set_player(_player)
