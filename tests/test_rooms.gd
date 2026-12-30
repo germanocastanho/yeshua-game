@@ -1,22 +1,8 @@
-extends GutTest
-
-const GAME: PackedScene = preload("res://scenes/game/game.tscn")
-const TIMEOUT: int = 400
-
-var _game: Node2D
-var _player: Player
+extends GameTest
 
 
 func before_each() -> void:
-	_game = GAME.instantiate()
-	add_child_autofree(_game)
-	_player = _game.get_node("Player")
-	await wait_physics_frames(5)
-
-
-func after_each() -> void:
-	_release()
-	Gifts.remove(Gifts.Gift.CALM_STORM)
+	await _start_in("start", Vector2(48.0, 144.0))
 
 
 func test_wind_blocks_the_end_without_the_gift() -> void:
@@ -57,7 +43,9 @@ func test_full_route() -> void:
 	assert_true(await _jump_out_of_climb(), "returns to hub")
 
 	await _use_gift()
-	assert_true(await _walk_to("end", 200.0), "crosses silenced wind")
+	assert_true(await _walk_to("end", 60.0), "crosses silenced wind")
+	await _use_gift()
+	await _walk_to("end", 200.0)
 	assert_true((_game.map.get_node("Goal") as Goal).reached)
 
 
@@ -66,59 +54,6 @@ func _reach_gift_room() -> void:
 	assert_true(await _walk_to("climb", 250.0), "hub to climb")
 	assert_true(await _walk_to("climb", 24.0), "off the platforms")
 	assert_true(await _walk_to("gift", 236.0), "climb to gift")
-
-
-func _room() -> String:
-	return (_game.map as Node).scene_file_path.get_file().get_basename()
-
-
-func _release() -> void:
-	for action: String in ["move_left", "move_right", "jump", "use_gift"]:
-		Input.action_release(action)
-
-
-func _steer(x: float) -> void:
-	Input.action_release("move_left")
-	Input.action_release("move_right")
-	if absf(x - _player.position.x) > 3.0:
-		Input.action_press("move_right" if x > _player.position.x else "move_left")
-
-
-func _tap_jump() -> void:
-	Input.action_press("jump")
-	await wait_physics_frames(2)
-	Input.action_release("jump")
-
-
-func _use_gift() -> void:
-	Input.action_press("use_gift")
-	await wait_physics_frames(3)
-	Input.action_release("use_gift")
-
-
-func _walk_to(room: String, x: float, jumping: bool = false) -> bool:
-	for frame: int in TIMEOUT:
-		if _room() == room:
-			_steer(x)
-			if absf(x - _player.position.x) <= 3.0 and _player.is_on_floor():
-				_release()
-				return true
-		else:
-			_steer(_exit_x(_room(), room))
-		if jumping and _player.is_on_wall() and _player.is_on_floor():
-			await _tap_jump()
-		await wait_physics_frames(1)
-	_release()
-	gut.p("stuck in %s at %s" % [_room(), _player.position])
-	return false
-
-
-func _exit_x(from: String, to: String) -> float:
-	if from == "gift":
-		return -100.0
-	if from == "hub" and to == "climb":
-		return 240.0
-	return 1000.0
 
 
 func _hop(takeoff_x: float, landing_x: float) -> bool:

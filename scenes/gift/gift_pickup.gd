@@ -4,8 +4,7 @@ extends Area2D
 
 
 func _ready() -> void:
-	if Gifts.has(gift):
-		queue_free()
+	if MetSys.register_storable_object(self):
 		return
 	body_entered.connect(_on_body_entered)
 
@@ -13,4 +12,5 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body is Player:
 		Gifts.add(gift)
+		MetSys.store_object(self)
 		queue_free()
