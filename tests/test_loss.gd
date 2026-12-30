@@ -24,7 +24,7 @@ func test_the_end_silences_the_gift_and_the_wind_returns() -> void:
 
 
 func test_the_gift_does_not_grow_back() -> void:
-	await _start_in("gift", Vector2(230.0, 144.0))
+	await _start_in("gift", Vector2(230.0, 320.0))
 	await _walk_to("gift", 264.0)
 	assert_true(Gifts.has(CALM_STORM))
 	Gifts.remove(CALM_STORM)

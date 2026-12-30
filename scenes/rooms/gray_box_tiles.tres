@@ -13,6 +13,20 @@ texture = SubResource("GradientTexture2D_gscnu")
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
+[sub_resource type="Gradient" id="Gradient_gscnu"]
+colors = PackedColorArray(0.25, 0.25, 0.3, 1, 0.25, 0.25, 0.3, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6j1ed"]
+gradient = SubResource("Gradient_gscnu")
+width = 16
+height = 16
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pa4vq"]
+texture = SubResource("GradientTexture2D_6j1ed")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
 [resource]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_6j1ed")
+sources/1 = SubResource("TileSetAtlasSource_pa4vq")
