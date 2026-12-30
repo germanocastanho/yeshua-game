@@ -29,6 +29,16 @@ func _on_room_loaded() -> void:
 	_backdrop.size = Vector2(camera.limit_right, camera.limit_bottom)
 	_darkness.visible = World.state == World.State.AFTER
 	_player.light.enabled = _darkness.visible
+	_hide_player_until_arrival()
+
+
+## A teleported kinematic body takes two physics steps to arrive. Until then, the
+## areas of a new room would see the player where they left the previous one.
+func _hide_player_until_arrival() -> void:
+	_player.set_collision_layer_value(1, false)
+	for step: int in 2:
+		await get_tree().physics_frame
+	_player.set_collision_layer_value(1, true)
 
 
 func _on_world_changed() -> void:
