@@ -95,6 +95,9 @@ uvx --from gdtoolkit==4.8.0 gdformat --line-length=88 <path/to/file.gd>
 # Testing (GUT)
 godot --headless -s addons/gut/gut_cmdln.gd -gtest=res://tests/<test_file.gd> -gexit
 godot --headless -s addons/gut/gut_cmdln.gd -gdir=res://tests -gexit
+
+# Import, linting, tests, and smoke test at once (exits with 1 on any failure)
+scripts/check.sh
 ```
 
 **Read the output, not the exit code.** The smoke test exits with 0 even when a script fails to load, and GUT exits with 0 when a test file fails to parse. A run passes only when its output has no `ERROR` line and the test count matches what you wrote. The first import of a fresh clone is the exception: it may complain about `*.translation` files it has not generated yet.
@@ -141,6 +144,7 @@ project/
 │   │   ├── player.gd    # script beside its scene
 │   │   └── player.tscn
 │   └── rooms/
+├── scripts/             # checks and development tools
 ├── tests/               # GUT tests: test_*.gd
 ├── translations/        # player-facing text (CSV)
 ├── .gitattributes       # LF line endings
