@@ -13,12 +13,15 @@ extends Area2D
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
 	body_exited.connect(_on_body_exited)
-	Gifts.changed.connect(_on_gifts_changed)
 	_fit_streaks()
 
 
 func silence() -> void:
 	_set_blowing(false)
+
+
+func blow() -> void:
+	_set_blowing(true)
 
 
 func _set_blowing(blowing: bool) -> void:
@@ -46,8 +49,3 @@ func _on_body_entered(body: Node2D) -> void:
 func _on_body_exited(body: Node2D) -> void:
 	if body is Player:
 		(body as Player).wind -= push
-
-
-func _on_gifts_changed() -> void:
-	if not Gifts.has(Gifts.Gift.CALM_STORM):
-		_set_blowing(true)

@@ -10,9 +10,9 @@ extends CharacterBody2D
 
 var wind: Vector2 = Vector2.ZERO
 
+@onready var body: ColorRect = $Body
 @onready var camera: Camera2D = $Camera
 @onready var light: PointLight2D = $Light
-@onready var _body: ColorRect = $Body
 
 
 func _ready() -> void:
@@ -38,4 +38,4 @@ func _physics_process(delta: float) -> void:
 
 func _update_color() -> void:
 	var gifted: bool = Gifts.has(Gifts.Gift.CALM_STORM)
-	_body.color = gifted_color if gifted else plain_color
+	body.color = gifted_color if gifted else plain_color

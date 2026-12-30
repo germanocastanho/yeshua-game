@@ -57,6 +57,13 @@ func _use_gift() -> void:
 	Input.action_release("use_gift")
 
 
+func _touch_the_block() -> void:
+	Input.action_press("move_right")
+	var taken := func() -> bool: return not Gifts.has(Gifts.Gift.CALM_STORM)
+	await wait_until(taken, 5.0)
+	_release()
+
+
 func _walk_to(room: String, x: float, jumping: bool = false) -> bool:
 	for frame: int in TIMEOUT:
 		if _room() == room:

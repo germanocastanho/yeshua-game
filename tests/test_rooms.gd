@@ -45,7 +45,7 @@ func test_full_route() -> void:
 	await _use_gift()
 	assert_true(await _walk_to("end", 60.0), "crosses silenced wind")
 	await _use_gift()
-	await _walk_to("end", 200.0)
+	await _touch_the_block()
 	assert_true((_game.map.get_node("Goal") as Goal).reached)
 
 	assert_true(await _walk_to("hub", 340.0), "the wind carries back")

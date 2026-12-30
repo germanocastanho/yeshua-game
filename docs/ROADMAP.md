@@ -30,7 +30,7 @@ The five rooms are not places yet. They compress the turn of the game, from Act 
 | Act | In the game | In the story | Status |
 | --- | --- | --- | --- |
 | I | Take the gift and silence the wind | Storm on the Sea of Galilee (Mk 4:35-41) | Approved |
-| III | Touch the block and lose the gift | The cross: darkness covers the land (Mk 15:33) | Current piece |
+| III | Touch the block and lose the gift | The cross: darkness covers the land (Mk 15:33) | Built, waiting for the author's verdict |
 | III | Empty gift room, black screen | Burial (Mk 15:42-47) | Approved |
 | IV | Rise with the wind | Resurrection (Jn 20:1-18) | Approved |
 | V | Dark map, new passages | Signs of the end (Mk 13:24-25) | Approved |

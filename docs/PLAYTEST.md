@@ -4,10 +4,10 @@ One session measures both milestones: the build opens with the milestone 1 route
 
 | Milestone | Passes when |
 | --- | --- |
-| 1 | Three people who had never finished it reach the yellow block without help |
-| 2 | Three people play past the yellow block, and at least two of them remark on the changed map unprompted and enter a passage they did not need |
+| 1 | Three people who had never finished it reach the block at End without help |
+| 2 | Three people play past the block, and at least two of them remark on the changed map unprompted and enter a passage they did not need |
 
-Someone who quits before the yellow block says nothing about milestone 2. If it happens twice, shorten the opening before inviting anyone else.
+Someone who quits before the block says nothing about milestone 2. If it happens twice, shorten the opening before inviting anyone else.
 
 ## Run
 
@@ -44,7 +44,7 @@ godot --headless --export-release Windows /path/to/Yeshua.exe
 3. Climb: stairs with weak wind; the exit is at the bottom right.
 4. Gift: wind pushes the player in and blocks the way out until the gift is used. A hint names the key once the gift is taken.
 5. Back up the stairs, through the wind, to End, where a second wind guards the gray block.
-6. Touching the block turns it yellow and silences the gift. The wind returns, and the button does nothing.
+6. Touching the block holds the player for a second while the cyan leaves them and fills the block. Then the wind returns, and the button does nothing.
 7. The only way on is back down to Gift. Without the gift nobody leaves it, and stepping where the gift was brings about four seconds of black screen.
 
 Silence lasts until the player leaves the room or loses the gift.
@@ -78,8 +78,8 @@ Watch over a shared screen. Say only: "It is a sketch without art, about five mi
 | Watch for | Tester 1 | Tester 2 | Tester 3 |
 | --- | --- | --- | --- |
 | Had finished milestone 1 before? | | | |
-| Reached the yellow block without help? | | | |
-| Time to the yellow block | | | |
+| Reached the block without help? | | | |
+| Time to the block | | | |
 | Linked the gift to the wind? | | | |
 | Where did they get stuck? | | | |
 | Lost the gift: kept playing, or thought it was over or broken? | | | |
@@ -101,6 +101,7 @@ Ask at the end: "When did you feel like stopping?"
 | `push` of Wind in Climb | (-50, 0) | `scenes/rooms/climb.tscn` |
 | `push` of Wind in Gift | (220, 0) | `scenes/rooms/gift.tscn` |
 | `push` of Updraft in Gift and Hub | (0, -160) | `scenes/rooms/gift.tscn`, `scenes/rooms/hub.tscn` |
+| `transfer_time` of the loss | 1 s | `scenes/gift/gift_loss.tscn` |
 | `burial_time` and `fade_time` | 3 s and 0.5 s | `scenes/game/game.tscn` |
 | `color` of Darkness | (0.3, 0.3, 0.38) | `scenes/game/game.tscn` |
 | `energy` of the lights | 3 in passages, 1 on the player | `scenes/light/light.tscn`, `scenes/player/player.tscn` |
