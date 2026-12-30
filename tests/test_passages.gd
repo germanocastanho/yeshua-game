@@ -48,6 +48,15 @@ func test_the_tunnel_is_a_shortcut_to_the_far_side() -> void:
 	assert_gt(_player.position.x, 576.0)
 
 
+func test_the_chamber_returns_the_gift_for_good() -> void:
+	World.state = World.State.AFTER
+	await _start_in("end", Vector2(20.0, 144.0))
+	assert_true(await _walk_to("end", 440.0), "into the chamber")
+	assert_true(Gifts.has(Gifts.Gift.CALM_STORM))
+	assert_true(await _walk_to("end", 20.0), "past the block again")
+	assert_true(Gifts.has(Gifts.Gift.CALM_STORM))
+
+
 func _is_solid(room: String, point: Vector2) -> bool:
 	await _start_in(room, Vector2(100.0, 100.0))
 	var query := PhysicsPointQueryParameters2D.new()

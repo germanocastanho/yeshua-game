@@ -48,9 +48,30 @@ func test_full_route() -> void:
 	await _walk_to("end", 200.0)
 	assert_true((_game.map.get_node("Goal") as Goal).reached)
 
+	assert_true(await _walk_to("hub", 340.0), "the wind carries back")
+	await _descend_to_gift_room()
+	Input.action_press("move_right")
+	await wait_until(func() -> bool: return World.state == World.State.AFTER, 5.0)
+	await wait_until(func() -> bool: return _player.is_physics_processing(), 8.0)
+	assert_true(await _walk_to("gift", 270.0), "wakes up in the tomb")
+	await _tap_jump()
+	assert_true(await _arrives_in("hub"), "lifted out of the tomb")
+	assert_true(await _walk_to("hub", 340.0), "west with the wind")
+	assert_true(await _jump_over_the_pit(), "over the pit")
+	assert_true(await _walk_to("start", 28.0, true), "back to the first wall")
+	assert_false(Gifts.has(Gifts.Gift.CALM_STORM))
+	await wait_physics_frames(150)
+	var ending: ColorRect = _game.map.get_node("After/Finish/Overlay/Ending")
+	assert_eq(ending.modulate.a, 1.0)
+	assert_string_contains(tr((ending.get_node("Message") as Label).text), "Fim")
+
 
 func _reach_gift_room() -> void:
 	assert_true(await _walk_to("hub", 200.0, true), "start to hub")
+	await _descend_to_gift_room()
+
+
+func _descend_to_gift_room() -> void:
 	assert_true(await _walk_to("climb", 250.0), "hub to climb")
 	assert_true(await _walk_to("climb", 24.0), "off the platforms")
 	assert_true(await _walk_to("gift", 236.0), "climb to gift")
@@ -79,3 +100,12 @@ func _jump_out_of_climb() -> bool:
 	await wait_physics_frames(60)
 	_release()
 	return _room() == "hub" and _player.position.x > 288.0
+
+
+func _jump_over_the_pit() -> bool:
+	await _walk_to("hub", 298.0)
+	Input.action_press("move_left")
+	await _tap_jump()
+	await wait_until(func() -> bool: return _player.is_on_floor(), 2.0)
+	_release()
+	return _room() == "hub" and _player.position.x < 224.0

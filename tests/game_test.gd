@@ -75,8 +75,8 @@ func _walk_to(room: String, x: float, jumping: bool = false) -> bool:
 
 
 func _exit_x(from: String, to: String) -> float:
-	if from == "gift":
-		return -100.0
 	if from == "hub" and to == "climb":
 		return 240.0
+	if from in ["gift", "end"] or to == "start":
+		return -100.0
 	return 1000.0

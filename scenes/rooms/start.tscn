@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" path="res://addons/MetroidvaniaSystem/Nodes/RoomInstance.tscn" id="1_fnewi"]
 [ext_resource type="TileSet" path="res://scenes/rooms/gray_box_tiles.tres" id="2_kvmxi"]
 [ext_resource type="Script" path="res://scenes/rooms/room_state.gd" id="2_t18pt"]
+[ext_resource type="PackedScene" path="res://scenes/finish/finish.tscn" id="4_t18pt"]
 
 [node name="Start" type="Node2D" unique_id=118292657]
 
@@ -22,3 +23,6 @@ tile_set = ExtResource("2_kvmxi")
 [node name="After" type="Node2D" parent="." unique_id=426922629]
 script = ExtResource("2_t18pt")
 state = 1
+
+[node name="Finish" parent="After" unique_id=2038950044 instance=ExtResource("4_t18pt")]
+position = Vector2(8, 128)

@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" path="res://scenes/goal/goal.tscn" id="3_qd7y0"]
 [ext_resource type="PackedScene" path="res://scenes/gift/gift_loss.tscn" id="4_gfgej"]
 [ext_resource type="PackedScene" path="res://scenes/light/light.tscn" id="7_gfgej"]
+[ext_resource type="PackedScene" path="res://scenes/gift/gift_pickup.tscn" id="8_pdi7v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pdi7v"]
 size = Vector2(208, 144)
@@ -45,3 +46,6 @@ state = 1
 
 [node name="ChamberLight" parent="After" unique_id=313841295 instance=ExtResource("7_gfgej")]
 position = Vector2(320, 128)
+
+[node name="GiftPickup" parent="After" unique_id=836942040 instance=ExtResource("8_pdi7v")]
+position = Vector2(440, 144)
