@@ -48,10 +48,6 @@ func test_the_tunnel_is_a_shortcut_to_the_far_side() -> void:
 	assert_gt(_player.position.x, 576.0)
 
 
-func _arrives_in(room: String) -> bool:
-	return await wait_until(func() -> bool: return _room() == room, 6.0)
-
-
 func _is_solid(room: String, point: Vector2) -> bool:
 	await _start_in(room, Vector2(100.0, 100.0))
 	var query := PhysicsPointQueryParameters2D.new()

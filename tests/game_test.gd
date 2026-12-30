@@ -10,6 +10,8 @@ var _player: Player
 
 func after_each() -> void:
 	_release()
+	if is_instance_valid(_game):
+		_game.free()
 	Gifts.remove(Gifts.Gift.CALM_STORM)
 	World.state = World.State.BEFORE
 
@@ -21,6 +23,10 @@ func _start_in(room: String, at: Vector2) -> void:
 	_player.position = at
 	add_child_autofree(_game)
 	await wait_physics_frames(5)
+
+
+func _arrives_in(room: String) -> bool:
+	return await wait_until(func() -> bool: return _room() == room, 6.0)
 
 
 func _room() -> String:
