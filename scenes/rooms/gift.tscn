@@ -23,7 +23,7 @@ tile_set = ExtResource("2_lpxwi")
 
 [node name="Wind" parent="." unique_id=117072628 instance=ExtResource("3_hy2p5")]
 position = Vector2(48, 16)
-push = 220.0
+push = Vector2(220, 0)
 
 [node name="Shape" type="CollisionShape2D" parent="Wind" unique_id=557360867]
 position = Vector2(80, 72)

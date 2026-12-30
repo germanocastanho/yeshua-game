@@ -8,7 +8,7 @@ extends CharacterBody2D
 @export var plain_color: Color = Color(0.92, 0.92, 0.92)
 @export var gifted_color: Color = Color(0.35, 0.85, 0.95)
 
-var wind: float = 0.0
+var wind: Vector2 = Vector2.ZERO
 
 @onready var camera: Camera2D = $Camera
 @onready var _body: ColorRect = $Body
@@ -21,9 +21,12 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	var direction: float = Input.get_axis("move_left", "move_right")
-	var target_speed: float = direction * run_speed + wind
+	var target_speed: float = direction * run_speed + wind.x
 	velocity.x = move_toward(velocity.x, target_speed, acceleration * delta)
-	velocity.y += gravity * delta
+	if wind.y == 0.0:
+		velocity.y += gravity * delta
+	else:
+		velocity.y = move_toward(velocity.y, wind.y, gravity * delta)
 	if is_on_floor() and Input.is_action_just_pressed("jump"):
 		velocity.y = -jump_speed
 	move_and_slide()

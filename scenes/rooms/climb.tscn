@@ -21,7 +21,7 @@ tile_set = ExtResource("2_mpgwv")
 
 [node name="Wind" parent="." unique_id=433436922 instance=ExtResource("3_dckor")]
 position = Vector2(16, 112)
-push = -50.0
+push = Vector2(-50, 0)
 
 [node name="Shape" type="CollisionShape2D" parent="Wind" unique_id=1837021604]
 position = Vector2(144, 80)

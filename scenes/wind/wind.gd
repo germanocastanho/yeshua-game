@@ -3,7 +3,7 @@ extends Area2D
 
 ## Requires a CollisionShape2D child named "Shape" with a RectangleShape2D.
 
-@export var push: float = -220.0
+@export var push: Vector2 = Vector2(-220.0, 0.0)
 @export var streaks_per_tile: float = 0.35
 
 @onready var _shape: CollisionShape2D = $Shape
@@ -31,9 +31,11 @@ func _fit_streaks() -> void:
 	_streaks.position = _shape.position
 	_streaks.emission_rect_extents = size / 2.0
 	_streaks.amount = maxi(1, roundi(size.x * size.y / 256.0 * streaks_per_tile))
-	_streaks.direction = Vector2(signf(push), 0.0)
-	_streaks.initial_velocity_min = absf(push)
-	_streaks.initial_velocity_max = absf(push)
+	_streaks.direction = push.normalized()
+	_streaks.initial_velocity_min = push.length()
+	_streaks.initial_velocity_max = push.length()
+	_streaks.angle_min = rad_to_deg(push.angle())
+	_streaks.angle_max = _streaks.angle_min
 
 
 func _on_body_entered(body: Node2D) -> void:

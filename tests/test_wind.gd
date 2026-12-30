@@ -59,7 +59,7 @@ func test_silencing_from_inside_clears_the_push() -> void:
 	Gifts.add(Gifts.Gift.CALM_STORM)
 	Input.action_press("use_gift")
 	await wait_physics_frames(3)
-	assert_eq(_player.wind, 0.0)
+	assert_eq(_player.wind, Vector2.ZERO)
 
 
 func test_removing_the_wind_clears_the_push() -> void:
@@ -67,7 +67,15 @@ func test_removing_the_wind_clears_the_push() -> void:
 	await wait_physics_frames(3)
 	remove_child(_wind)
 	await wait_physics_frames(3)
-	assert_eq(_player.wind, 0.0)
+	assert_eq(_player.wind, Vector2.ZERO)
+
+
+func test_upward_wind_lifts_the_player() -> void:
+	_wind.push = Vector2(0.0, -160.0)
+	_player.position.x = 200.0
+	await wait_physics_frames(60)
+	assert_lt(_player.position.y, -100.0)
+	assert_almost_eq(_player.velocity.y, -160.0, 0.1)
 
 
 func _farthest_x_while_jumping() -> float:
