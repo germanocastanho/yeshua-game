@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dcvsb4eblf40u"]
 
 [ext_resource type="Script" path="res://scenes/player/player.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/light/light.tscn" id="2"]
 
 [sub_resource type="RectangleShape2D" id="shape"]
 size = Vector2(12, 30)
@@ -21,3 +22,8 @@ position = Vector2(0, 1)
 shape = SubResource("shape")
 
 [node name="Camera" type="Camera2D" parent="."]
+
+[node name="Light" parent="." instance=ExtResource("2")]
+enabled = false
+color = Color(1, 1, 1, 1)
+energy = 1.0

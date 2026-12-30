@@ -4,6 +4,7 @@
 [ext_resource type="Script" path="res://scenes/rooms/room_state.gd" id="2_j3a0i"]
 [ext_resource type="TileSet" path="res://scenes/rooms/gray_box_tiles.tres" id="2_yhahm"]
 [ext_resource type="PackedScene" path="res://scenes/wind/wind.tscn" id="3_j3a0i"]
+[ext_resource type="PackedScene" path="res://scenes/light/light.tscn" id="5_j3a0i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yy0v4"]
 size = Vector2(192, 144)
@@ -40,7 +41,14 @@ state = 1
 [node name="Updraft" parent="After" unique_id=546288809 instance=ExtResource("3_j3a0i")]
 position = Vector2(576, 128)
 push = Vector2(0, -160)
+streaks_per_tile = 1.5
 
 [node name="Shape" type="CollisionShape2D" parent="After/Updraft" unique_id=373908567]
 position = Vector2(16, 32)
 shape = SubResource("RectangleShape2D_yhahm")
+
+[node name="ShaftLight" parent="After" unique_id=361210602 instance=ExtResource("5_j3a0i")]
+position = Vector2(592, 144)
+
+[node name="DoorLight" parent="After" unique_id=1872810534 instance=ExtResource("5_j3a0i")]
+position = Vector2(0, 128)

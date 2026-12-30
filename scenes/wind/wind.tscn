@@ -10,10 +10,14 @@ gradient = SubResource("white")
 width = 12
 height = 1
 
+[sub_resource type="CanvasItemMaterial" id="unshaded"]
+light_mode = 1
+
 [node name="Wind" type="Area2D" groups=["winds"]]
 script = ExtResource("1")
 
 [node name="Streaks" type="CPUParticles2D" parent="."]
+material = SubResource("unshaded")
 texture = SubResource("streak")
 lifetime = 0.4
 preprocess = 0.4

@@ -4,6 +4,7 @@
 [ext_resource type="Script" path="res://scenes/rooms/room_state.gd" id="2_dckor"]
 [ext_resource type="TileSet" path="res://scenes/rooms/gray_box_tiles.tres" id="2_mpgwv"]
 [ext_resource type="PackedScene" path="res://scenes/wind/wind.tscn" id="3_dckor"]
+[ext_resource type="PackedScene" path="res://scenes/light/light.tscn" id="5_dckor"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l1eel"]
 size = Vector2(288, 160)
@@ -34,3 +35,6 @@ shape = SubResource("RectangleShape2D_l1eel")
 [node name="After" type="Node2D" parent="." unique_id=1678219315]
 script = ExtResource("2_dckor")
 state = 1
+
+[node name="TunnelLight" parent="After" unique_id=816277806 instance=ExtResource("5_dckor")]
+position = Vector2(312, 32)

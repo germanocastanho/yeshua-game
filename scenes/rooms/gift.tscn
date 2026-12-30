@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" path="res://scenes/tomb/tomb.tscn" id="4_4ml62"]
 [ext_resource type="PackedScene" path="res://scenes/gift/gift_pickup.tscn" id="4_gk1o5"]
 [ext_resource type="PackedScene" path="res://scenes/gift/gift_hint.tscn" id="5_hint"]
+[ext_resource type="PackedScene" path="res://scenes/light/light.tscn" id="8_4ml62"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ml62"]
 size = Vector2(160, 144)
@@ -57,7 +58,11 @@ state = 1
 [node name="Updraft" parent="After" unique_id=61737749 instance=ExtResource("3_hy2p5")]
 position = Vector2(256, 0)
 push = Vector2(0, -160)
+streaks_per_tile = 1.5
 
 [node name="Shape" type="CollisionShape2D" parent="After/Updraft" unique_id=709260329]
 position = Vector2(16, 144)
 shape = SubResource("RectangleShape2D_hy2p5")
+
+[node name="ShaftLight" parent="After" unique_id=1742425225 instance=ExtResource("8_4ml62")]
+position = Vector2(272, 192)

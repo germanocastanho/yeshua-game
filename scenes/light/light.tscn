@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dr7fynxo2gv22"]
+
+[sub_resource type="Gradient" id="falloff"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="glow"]
+gradient = SubResource("falloff")
+width = 160
+height = 160
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Light" type="PointLight2D"]
+color = Color(1, 0.85, 0.5, 1)
+energy = 3.0
+texture = SubResource("glow")

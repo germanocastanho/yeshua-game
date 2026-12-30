@@ -11,6 +11,7 @@ extends CharacterBody2D
 var wind: Vector2 = Vector2.ZERO
 
 @onready var camera: Camera2D = $Camera
+@onready var light: PointLight2D = $Light
 @onready var _body: ColorRect = $Body
 
 

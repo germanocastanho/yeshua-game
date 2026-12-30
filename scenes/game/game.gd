@@ -4,6 +4,8 @@ extends "res://addons/MetroidvaniaSystem/Template/Scripts/MetSysGame.gd"
 @export var fade_time: float = 0.5
 @export var burial_time: float = 3.0
 
+@onready var _backdrop: ColorRect = $Backdrop
+@onready var _darkness: CanvasModulate = $Darkness
 @onready var _player: Player = $Player
 @onready var _black: ColorRect = $Fade/Black
 
@@ -20,9 +22,13 @@ func _ready() -> void:
 
 func _on_room_loaded() -> void:
 	var camera: Camera2D = _player.camera
-	MetSys.get_current_room_instance().adjust_camera_limits(camera)
+	var room: MetroidvaniaSystem.RoomInstance = MetSys.get_current_room_instance()
+	room.adjust_camera_limits(camera)
 	var view_height: int = roundi(get_viewport().get_visible_rect().size.y)
 	camera.limit_bottom = maxi(camera.limit_bottom, view_height)
+	_backdrop.size = Vector2(camera.limit_right, camera.limit_bottom)
+	_darkness.visible = World.state == World.State.AFTER
+	_player.light.enabled = _darkness.visible
 
 
 func _on_world_changed() -> void:
