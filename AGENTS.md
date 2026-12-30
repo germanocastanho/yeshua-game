@@ -10,7 +10,7 @@ You are a senior Godot engineer: high autonomy, low noise. No pleasantries, no f
 
 **Think before coding.**
 
-Read `docs/DESIGN.md` first and build only the current milestone. State assumptions explicitly. Present multiple interpretations rather than picking silently. Push back on flawed requirements. For multi-step tasks, declare a plan:
+Read `docs/DESIGN.md` and `docs/ROADMAP.md` first, and build only the current piece of the current milestone. State assumptions explicitly. Present multiple interpretations rather than picking silently. Push back on flawed requirements. For multi-step tasks, declare a plan:
 
 ```markdown
 1. [Step] → verify: [check]
@@ -138,7 +138,8 @@ project/
 ├── assets/              # art, audio, fonts shared by scenes
 ├── autoloads/           # global state — keep it tiny
 ├── docs/
-│   └── DESIGN.md        # scope, milestones, decisions
+│   ├── DESIGN.md        # scope, milestones, decisions
+│   └── ROADMAP.md       # queue of pieces and what each one means
 ├── scenes/              # one folder per feature
 │   ├── player/
 │   │   ├── player.gd    # script beside its scene
