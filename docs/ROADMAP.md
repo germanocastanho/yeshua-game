@@ -7,7 +7,7 @@ The order in which the game is built, one small piece at a time, and what each p
 1. Describe it: what it means in the story, what the player does, and what changes on screen.
 2. The author approves the description.
 3. Build that piece and nothing else.
-4. The author plays only that piece. The next one waits for the verdict.
+4. The author plays only that piece, with `godot --scene res://scripts/play_piece.tscn`. The next one waits for the verdict.
 
 ## Queue
 
