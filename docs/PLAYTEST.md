@@ -1,6 +1,13 @@
-# Playtest: Milestone 1
+# Playtest: Milestones 1 and 2
 
-The milestone passes when three people get through without instructions. Automated tests prove that the route can be finished, not that it is clear or feels good.
+One session measures both milestones: the build opens with the milestone 1 route, and the turn comes right after it. Automated tests prove that the route can be finished, not that it is clear, feels good, or makes anyone curious.
+
+| Milestone | Passes when |
+| --- | --- |
+| 1 | Three people who had never finished it reach the yellow block without help |
+| 2 | Three people play past the yellow block, and at least two of them remark on the changed map unprompted and enter a passage they did not need |
+
+Someone who quits before the yellow block says nothing about milestone 2. If it happens twice, shorten the opening before inviting anyone else.
 
 ## Run
 
@@ -18,6 +25,8 @@ Do not show this table to testers.
 
 ## Route
 
+### Before
+
 ```text
 [Start] - [Hub] - wind - [End]
             |
@@ -28,22 +37,51 @@ Do not show this table to testers.
 2. Hub: strong wind blocks the way east; a hole leads down.
 3. Climb: stairs with weak wind; the exit is at the bottom right.
 4. Gift: wind pushes the player in and blocks the way out until the gift is used. A hint names the key once the gift is taken.
-5. Back up the stairs, through the wind, to End: the gray block turns yellow.
+5. Back up the stairs, through the wind, to End, where a second wind guards the gray block.
+6. Touching the block turns it yellow and silences the gift. The wind returns, and the button does nothing.
+7. The only way on is back down to Gift. Without the gift nobody leaves it, and stepping where the gift was brings about four seconds of black screen.
 
-Silence lasts until the player leaves the room.
+Silence lasts until the player leaves the room or loses the gift.
+
+### After
+
+```text
+[Start] - [Hub, west] <- wind - [Hub, east] - [End] - chamber
+               |                     ^
+            [Climb] --- tunnel ----> |
+               |                     |
+               +------- [Gift] -- updraft
+```
+
+The map is dark, and the dark slab that each room showed before is gone.
+
+| Room | Slab | Opens | Needed to finish? |
+| --- | --- | --- | --- |
+| Gift | Ceiling, above the gift | Shaft; jump, and the wind lifts the player to the Hub | Yes |
+| Hub | Floor, next to End | Top of the shaft | Yes |
+| End | Wall behind the block | Chamber that returns the gift | No |
+| Climb | East wall, at the top | Tunnel to the shaft | No |
+| Start | Wall behind the starting point | Door of light, which ends the test | Yes |
+
+Every room can be reached without the gift.
 
 ## Session
 
-Say only: "Play until you think it is over." Do not answer questions about the game.
+Watch over a shared screen. Say only: "It is a sketch without art, about five minutes long. Play until you think it is over, and stop whenever you want." Do not answer questions about the game.
 
-| Question | Tester 1 | Tester 2 | Tester 3 |
+| Watch for | Tester 1 | Tester 2 | Tester 3 |
 | --- | --- | --- | --- |
-| Finished without help? | | | |
-| Total time | | | |
-| Time from taking the gift to using it | | | |
+| Had finished milestone 1 before? | | | |
+| Reached the yellow block without help? | | | |
+| Time to the yellow block | | | |
 | Linked the gift to the wind? | | | |
 | Where did they get stuck? | | | |
-| Knew it was over? | | | |
+| Lost the gift: kept playing, or thought it was over or broken? | | | |
+| First words when the map came back dark | | | |
+| Entered the chamber? The tunnel? | | | |
+| Color at the end (cyan means they found the gift again) | | | |
+
+Ask at the end: "When did you feel like stopping?"
 
 ## Tuning
 
@@ -53,13 +91,19 @@ Say only: "Play until you think it is over." Do not answer questions about the g
 | `acceleration` | 900 | `scenes/player/player.tscn` |
 | `jump_speed` | 400 | `scenes/player/player.tscn` |
 | `gravity` | 1000 | `scenes/player/player.tscn` |
-| `push` in Hub | -220 | `scenes/rooms/hub.tscn` |
-| `push` in Climb | -50 | `scenes/rooms/climb.tscn` |
-| `push` in Gift | 220 | `scenes/rooms/gift.tscn` |
+| `push` of Wind in Hub and End | (-220, 0) | `scenes/rooms/hub.tscn`, `scenes/rooms/end.tscn` |
+| `push` of Wind in Climb | (-50, 0) | `scenes/rooms/climb.tscn` |
+| `push` of Wind in Gift | (220, 0) | `scenes/rooms/gift.tscn` |
+| `push` of Updraft in Gift and Hub | (0, -160) | `scenes/rooms/gift.tscn`, `scenes/rooms/hub.tscn` |
+| `burial_time` and `fade_time` | 3 s and 0.5 s | `scenes/game/game.tscn` |
+| `color` of Darkness | (0.3, 0.3, 0.38) | `scenes/game/game.tscn` |
+| `energy` of the lights | 3 in passages, 1 on the player | `scenes/light/light.tscn`, `scenes/player/player.tscn` |
 
 Limits:
 
 - A blocking wind needs a `push` stronger than `run_speed`.
+- Leave a few tiles without wind next to every door. Otherwise the wind throws the player back and forth between two rooms.
 - The climb needs jumps higher than 48 px; the default reaches about 76 px.
+- Full darkness turns into a blur on a shared screen.
 
 If testers complain about missed jumps, try coyote time, jump buffering, and variable jump height, in that order. None of them is implemented.

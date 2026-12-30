@@ -283,7 +283,7 @@ The vertical slice proves the game with one region, two gifts, and one encounter
 
 Each milestone unlocks the next only when its criterion is met. The riskiest hypothesis, losing the gifts and still wanting to play, is tested before any art.
 
-- [ ] **1. Gray box.** A rectangle, five rooms, jumping, wind, and a gift that silences the wind. Passes when three people get through without instructions.
+- [ ] **1. Gray box.** A rectangle, five rooms, jumping, wind, and a gift that silences the wind. Passes when three people get through without instructions. Measured in the milestone 2 sessions, which open with the same route.
 - [ ] **2. Gray-box inversion.** The same five rooms without the gift and then in their end-times state: dark and with new passages. Passes when testers notice the change and want to see what it opened.
 - [ ] **3. Casting out.** Word and two spirits, still without art. Passes when the fight is fun with rectangles.
 - [ ] **4. Vertical slice.** Galilee with final art and sound, two gifts, and the Storm. Passes when 6 out of 10 strangers reach the end.
