@@ -311,7 +311,8 @@ The first row defines all the others: without the loss of the gifts, Acts III to
 | Subtitle | O Filho do Homem (Dan 7:13; Mk 14:62; Rev 1:13) | O Escolhido, O Rei dos Reis, O Ungido |
 | Development language | English for code, file names, commits, and documentation | Portuguese |
 | Game language | Brazilian Portuguese dialogue; English translation later | English from the start |
+| Pace | No commitment: an order of pieces, without dates | Hours per week |
 
 ### Open
 
-- **Hours per week:** to be set by the author.
+Listed in [TODO.md](TODO.md#decisions-for-the-author), next to what each one blocks.
