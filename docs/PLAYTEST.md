@@ -23,10 +23,10 @@ godot
 
 Do not show this table to testers.
 
-Build for Windows, with the Godot 4.8 export template installed:
+Build for Windows, with the Godot 4.8 export template installed. A robot plays the exported file from start to end before it is zipped:
 
 ```bash
-godot --headless --export-release Windows /path/to/Yeshua.exe
+scripts/build_windows.sh /path/to/folder
 ```
 
 ## Route
