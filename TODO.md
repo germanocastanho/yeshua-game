@@ -6,7 +6,7 @@ This file changes in the same commit as the piece it describes.
 
 ## Now: Release
 
-**Milestone 3. Turn: Claude.**
+**Milestone 3. Turn: author. Built, waiting for the verdict.**
 
 - **Story:** the second order is to come out. The spirit convulses the man and leaves with a loud cry, and he goes free (Mk 1:25-26).
 - **Action:** wait until the red fills the man, then use the voice. Before that, the voice only silences the spirit.
@@ -17,10 +17,10 @@ Not in this piece: being hurt by the shout. It comes next.
 
 Steps:
 
-- [ ] The rule: a spirit leaves only when it shows itself, with the red filling the man
-- [ ] The way out: the convulsion, the red tearing away, the last cry
-- [ ] The man set free: light, breathing calmly, no longer struck by the voice
-- [ ] A test that plays the whole fight, from the first shout to the release
+- [x] The rule: a spirit leaves only when it shows itself, with the red filling the man
+- [x] The way out: the convulsion, the red tearing away, the last cry
+- [x] The man set free: light, breathing calmly, no longer struck by the voice
+- [x] A test that plays the whole fight, from the first shout to the release
 - [ ] Author plays it and gives a verdict
 
 ## Next
@@ -41,7 +41,7 @@ Milestone 3 started before the sessions by the author's decision (2026-12-31). T
 
 One piece at a time, still without art:
 
-- [ ] **Being hit:** what happens to the player
+- [ ] **Being hit:** what happens to the player. The last cry of a spirit that leaves must not count
 - [ ] **Held Word:** holding the button extends the range
 - [ ] **Second spirit:** the one that throws a boy into fire and water (Mk 9:17-27) and moves erratically up close
 - [ ] **Verdict:** the author judges whether both fights are fun
@@ -58,6 +58,7 @@ One piece at a time, still without art:
 | Gap | Consequence | Solved in |
 | --- | --- | --- |
 | Never run on a real Windows machine or with a physical gamepad since milestone 2 | A failure would show up during a session | Sessions |
+| The man is occupied again when his room reloads | None yet: the practice room has no way out | Milestone 4 |
 
 ## Later
 

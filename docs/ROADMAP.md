@@ -34,7 +34,7 @@ The wind is the sky. What changes is how it answers Yeshua:
 
 - **Cyan:** Calm the Storm and the wind
 - **Yellow:** an open way
-- **White:** Yeshua and his voice
+- **White:** Yeshua and his voice; whoever goes free keeps some of that light
 - **Red:** the Adversary and his spirits; the Dragon is red (Rev 12:3)
 
 ## Casting out
@@ -46,6 +46,9 @@ Nobody is killed: the spirit leaves and the person goes free. The fight is built
 | The voice strikes what stands in front of him | With one order he silences the spirit and drives it out (Mk 1:25) |
 | Red swells inside a man and leaves him as a jagged wave | In Capernaum, a spirit cries out through the man it occupies (Mk 1:23-24) |
 | The voice takes the breath away from the one who shouts | "Be silent" is the first order the spirit hears (Mk 1:25) |
+| The spirit leaves only when the red fills the man; before that, the voice just silences it | In the gospels a spirit shows itself first: one cries out (Mk 1:24), one convulses a boy (Mk 9:20), one says its name (Mk 5:9) |
+| The man shakes, and the red flees from Yeshua as one last cry | It convulses the man and leaves with a loud cry (Mk 1:26) |
+| The man stays light and breathes by himself | He is free; breath and spirit are the same word in Greek |
 
 The voice silences the one who shouts, not a shout already in the air. Holding what flies is the role of Calm the Storm.
 
