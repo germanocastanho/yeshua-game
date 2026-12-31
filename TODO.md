@@ -4,38 +4,45 @@ What is left to do, in what order, and whose turn it is. The order is fixed; the
 
 This file changes in the same commit as the piece it describes.
 
-## Now: `playtest-002`
+## Now: Word
 
-**Milestone 2. Turn: Claude. The author approved the release on 2026-12-31.**
+**Milestone 3. Turn: Claude.**
 
-- [x] Name the gamepad button in the gift hint
-- [x] Bring into the repository the script that builds for Windows and the robot that plays the build
-- [x] Build it, and let the robot play the whole route
-- [ ] Publish it as `yeshua-win.zip`
-- [ ] Update the public guide, which still describes milestone 1
+- **Story:** his voice is what casts out a spirit (Mk 1:25).
+- **Action:** a button of its own makes the voice strike to the side the player last moved to.
+- **Screen:** white waves leave his mouth, and a target that stands still flashes and recoils when they hit it.
+- **Question for the author:** did the voice come out at once and reach as far as you expected?
+
+Steps:
+
+- [ ] Word as a gift, with its own button and its own sign on the body
+- [ ] The burst of voice, which strikes each target once
+- [ ] A practice room apart from the five rooms, with targets that stand still
+- [ ] Open `scripts/play_piece.tscn` in the practice room
+- [ ] Author plays it and gives a verdict
 
 ## Next
 
 | # | Piece | Turn | Starts when |
 | --- | --- | --- | --- |
-| 1 | Sessions with three testers | Author | `playtest-002` is public |
-| 2 | Milestone 3, one piece at a time | Claude builds, the author judges | `playtest-002` is public |
+| 1 | Sessions with three testers | Author | Now: [`playtest-002`](https://github.com/germanocastanho/yeshua-game/releases/tag/playtest-002) is public |
+| 2 | Rest of milestone 3 | Claude builds, the author judges | Word is approved |
 
-Milestone 3 starts before the sessions by the author's decision (2026-12-31). The risk is small, because casting out does not depend on losing the gifts: if the sessions show that the loss puts people off, Acts III to V change and milestone 3 stays.
+Milestone 3 started before the sessions by the author's decision (2026-12-31). The risk is small, because casting out does not depend on losing the gifts: if the sessions show that the loss puts people off, Acts III to V change and milestone 3 stays.
 
 ### 1. Sessions with three testers
 
 - [ ] Run the sessions with the script and the table in [PLAYTEST.md](docs/PLAYTEST.md)
 - [ ] Decide whether milestones 1 and 2 pass, by the criteria in that file
 
-### 2. Milestone 3: casting out
+### 2. Rest of milestone 3: casting out
 
-One piece at a time, in a test room of its own, still without art:
+One piece at a time, still without art:
 
-- [ ] **Word:** a short burst of voice against a target that stands still
 - [ ] **First spirit:** the one that shouts in Capernaum (Mk 1:23-26) and attacks from afar
 - [ ] **Release:** the spirit leaves and the person goes free
 - [ ] **Being hit:** what happens to the player
+- [ ] **Held Word:** holding the button extends the range
 - [ ] **Second spirit:** the one that throws a boy into fire and water (Mk 9:17-27) and moves erratically up close
 - [ ] **Verdict:** the author judges whether both fights are fun
 
@@ -50,7 +57,6 @@ One piece at a time, in a test room of its own, still without art:
 
 | Gap | Consequence | Solved in |
 | --- | --- | --- |
-| The public build only has milestone 1 | Testers cannot play the inversion | `playtest-002` |
 | Never run on a real Windows machine or with a physical gamepad since milestone 2 | A failure would show up during a session | Sessions |
 | The code assumes a single gift: player color and button belong to Calm the Storm | Word needs its own button and another color rule | Milestone 3, Word |
 
@@ -72,5 +78,6 @@ Broken into pieces only when the previous milestone passes.
 | Dark map, new passages | 2 | Approved, 2026-12-30 |
 | The loss: the cyan goes to the block | 2 | Approved, 2026-12-31 |
 | Door of light: the darkness lifts before the message | 2 | Approved, 2026-12-31 |
+| `playtest-002`: Windows build played by a robot, public guide updated | 2 | Published, 2026-12-31 |
 
 Milestones 1 and 2 themselves are still open: they pass with testers, not with the author.
