@@ -33,21 +33,18 @@ Milestone 3 starts before the sessions by the author's decision (2026-12-31). Th
 One piece at a time, in a test room of its own, still without art:
 
 - [ ] **Word:** a short burst of voice against a target that stands still
-- [ ] **First spirit**
+- [ ] **First spirit:** the one that shouts in Capernaum (Mk 1:23-26) and attacks from afar
 - [ ] **Release:** the spirit leaves and the person goes free
 - [ ] **Being hit:** what happens to the player
-- [ ] **Second spirit**
+- [ ] **Second spirit:** the one that throws a boy into fire and water (Mk 9:17-27) and moves erratically up close
 - [ ] **Verdict:** the author judges whether both fights are fun
 
 ## Decisions for the author
 
 | Decision | Recommendation | Blocks |
 | --- | --- | --- |
-| Which two spirits? | The one that shouts in the synagogue of Capernaum (Mk 1:23-26), which attacks from afar, and the one that throws the boy into fire and water (Mk 9:17-27), which moves erratically up close | Milestone 3, first spirit |
 | Where is Word obtained in the vertical slice? | Start the slice with Word already active, since the Jordan is not one of its three episodes | Milestone 4 |
 | How does the screen show more than one gift? | Decide with the first version of Word on screen | Milestone 3, Word |
-
-Mk 9:14-29 is not in the episode table of [DESIGN.md](docs/DESIGN.md). Choosing that spirit means adding it.
 
 ## Known gaps
 

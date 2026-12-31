@@ -119,7 +119,7 @@ Thirty-seven episodes cover the whole story. Treatment controls cost: Playable n
 | Rejection at Nazareth | Lk 4:16-30 | Cutscene | He reads Isa 61:1-2; the town stays shut until the resurrection |
 | Calling of the Twelve | Mk 1:16-20; 3:13-19 | Playable | Disciples scattered across the map; each one opens a service in Capernaum |
 | Sermon on the Mount and parables | Mt 5-7; 13; Lk 15 | Playable | Parables become optional puzzle rooms |
-| Healings and deliverances | Mk 1:21-45; 2:1-12; 5:21-43 | Playable | Short quests; the healed start living on the map |
+| Healings and deliverances | Mk 1:21-45; 2:1-12; 5:21-43; 9:14-29 | Playable | Short quests; the healed start living on the map |
 | Calming of the storm | Mk 4:35-41 | Playable | Encounter on the boat; gift: Calm the Storm |
 | Legion | Mk 5:1-20 | Playable | Encounter in the Decapolis |
 | Death of John the Baptist | Mk 6:14-29 | Narrated | A warning of what awaits the hero |
@@ -311,6 +311,7 @@ The first row defines all the others: without the loss of the gifts, Acts III to
 | Subtitle | O Filho do Homem (Dan 7:13; Mk 14:62; Rev 1:13) | O Escolhido, O Rei dos Reis, O Ungido |
 | Development language | English for code, file names, commits, and documentation | Portuguese |
 | Game language | Brazilian Portuguese dialogue; English translation later | English from the start |
+| First two spirits | The one that shouts in Capernaum (Mk 1:23-26), from afar; the one that throws a boy into fire and water (Mk 9:17-27), up close | Legion, kept for the Decapolis |
 | Pace | No commitment: an order of pieces, without dates | Hours per week |
 
 ### Open
