@@ -103,6 +103,8 @@ Ask at the end: "When did you feel like stopping?"
 | `push` of Wind in Gift | (220, 0) | `scenes/rooms/gift.tscn` |
 | `push` of Updraft in Gift and Hub | (0, -160) | `scenes/rooms/gift.tscn`, `scenes/rooms/hub.tscn` |
 | `reach` and `duration` of Word | 40 px from his middle, and 0.15 s | `scenes/word/word.tscn` |
+| `breath_time` of the spirit | 2 s | `scenes/spirit/shouting_spirit.tscn` |
+| `speed` of the shout | 160 | `scenes/spirit/shout.tscn` |
 | `transfer_time` of the loss | 1 s | `scenes/gift/gift_loss.tscn` |
 | `lift_time`, `look_time`, and `fade_time` of the door | 2 s, 1.5 s, and 2 s | `scenes/finish/finish.tscn` |
 | `burial_time` and `fade_time` | 3 s and 0.5 s | `scenes/game/game.tscn` |
@@ -115,5 +117,6 @@ Limits:
 - Leave a few tiles without wind next to every door. Otherwise the wind throws the player back and forth between two rooms.
 - The climb needs jumps higher than 48 px; the default reaches about 76 px.
 - Full darkness turns into a blur on a shared screen.
+- A shout needs a `speed` above 150. A slower one stays under someone who runs away for longer than a jump lasts.
 
 If testers complain about missed jumps, try coyote time, jump buffering, and variable jump height, in that order. None of them is implemented.

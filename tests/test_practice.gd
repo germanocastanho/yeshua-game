@@ -1,19 +1,30 @@
 extends GameTest
 
-const START: Vector2 = Vector2(136.0, 144.0)
+const START: Vector2 = Vector2(48.0, 144.0)
+
+var _broken_on: Node2D
 
 
-func test_every_target_can_be_struck() -> void:
-	Gifts.add(Gifts.Gift.WORD)
+func before_each() -> void:
+	_broken_on = null
+
+
+func test_the_shout_breaks_on_whoever_stands_still() -> void:
 	await _start_in("practice", START)
-	for target: String in ["Left", "Right", "Raised"]:
-		watch_signals(_target(target))
-	await _strike_from(92.0, "move_left")
-	assert_signal_emit_count(_target("Left"), "area_entered", 1)
-	await _strike_from(180.0, "move_right")
-	assert_signal_emit_count(_target("Right"), "area_entered", 1)
-	await _strike_from(238.0, "move_right", true)
-	assert_signal_emit_count(_target("Raised"), "area_entered", 1)
+	await _next_shout()
+	await wait_until(_is_broken, 3.0)
+	assert_eq(_broken_on, _player)
+
+
+func test_a_jump_clears_the_shout() -> void:
+	await _start_in("practice", START)
+	var shout: Shout = await _next_shout()
+	var is_close := func() -> bool:
+		return _is_broken() or shout.global_position.x < START.x + 40.0
+	await wait_until(is_close, 2.0)
+	await _tap_jump()
+	await wait_until(_is_broken, 3.0)
+	assert_eq(_broken_on, _game.map.get_node("Terrain"))
 
 
 func test_the_hint_names_the_button() -> void:
@@ -25,18 +36,14 @@ func test_the_hint_names_the_button() -> void:
 	assert_ne(tr(hint.text), hint.text)
 
 
-func _target(target: String) -> Area2D:
-	return _game.map.get_node(target)
+func _next_shout() -> Shout:
+	var spirit: ShoutingSpirit = _game.map.get_node("ShoutingSpirit")
+	await wait_for_signal(spirit.child_entered_tree, spirit.breath_time * 1.5)
+	var shout: Shout = spirit.get_child(-1)
+	var note := func(body: Node2D) -> void: _broken_on = body
+	shout.body_entered.connect(note, CONNECT_ONE_SHOT)
+	return shout
 
 
-func _strike_from(x: float, toward: String, jumping: bool = false) -> void:
-	assert_true(await _walk_to("practice", x))
-	Input.action_press(toward)
-	await wait_physics_frames(1)
-	Input.action_release(toward)
-	if jumping:
-		await _tap_jump()
-		await wait_physics_frames(15)
-	Input.action_press("speak")
-	await wait_physics_frames(20)
-	_release()
+func _is_broken() -> bool:
+	return _broken_on != null

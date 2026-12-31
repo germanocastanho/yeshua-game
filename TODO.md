@@ -6,7 +6,7 @@ This file changes in the same commit as the piece it describes.
 
 ## Now: First spirit
 
-**Milestone 3. Turn: Claude.**
+**Milestone 3. Turn: author. Built, waiting for the verdict.**
 
 - **Story:** in the synagogue of Capernaum, a spirit cries out through the man it occupies (Mk 1:23-24). The first order it hears is to be silent (Mk 1:25).
 - **Action:** jump over the shout, get close, and use the voice to silence the one who shouts.
@@ -17,10 +17,10 @@ Not in this piece: freeing the man, and being hurt by the shout. Both come next.
 
 Steps:
 
-- [ ] The man, with the spirit inside him
-- [ ] The breath that announces the shout, and the wave that crosses the room
-- [ ] The voice takes the breath away
-- [ ] The practice room, with the man in place of the targets
+- [x] The man, with the spirit inside him
+- [x] The breath that announces the shout, and the wave that crosses the room
+- [x] The voice takes the breath away
+- [x] The practice room, with the man in place of the targets
 - [ ] Author plays it and gives a verdict
 
 ## Next
@@ -53,6 +53,7 @@ One piece at a time, still without art:
 | --- | --- | --- |
 | Where is Word obtained in the vertical slice? | Start the slice with Word already active, since the Jordan is not one of its three episodes | Milestone 4 |
 | Does Word stay on J and X? The author may move it | Decide after both fights, when jumping and speaking overlap | Nothing |
+| Should the voice also stop a shout in the air? | No: that is the role of Calm the Storm, and pressing the button nonstop would win the fight | Nothing |
 
 ## Known gaps
 
