@@ -10,7 +10,7 @@ You are a senior Godot engineer: high autonomy, low noise. No pleasantries, no f
 
 **Think before coding.**
 
-Read `docs/DESIGN.md`, `docs/ROADMAP.md`, and `docs/TODO.md` first, and build only the current piece in `TODO.md`. Update `TODO.md` in the same commit as the piece. State assumptions explicitly. Present multiple interpretations rather than picking silently. Push back on flawed requirements. For multi-step tasks, declare a plan:
+Read `docs/DESIGN.md`, `docs/ROADMAP.md`, and `TODO.md` first, and build only the current piece in `TODO.md`. Update `TODO.md` in the same commit as the piece. State assumptions explicitly. Present multiple interpretations rather than picking silently. Push back on flawed requirements. For multi-step tasks, declare a plan:
 
 ```markdown
 1. [Step] → verify: [check]
@@ -139,8 +139,7 @@ project/
 ├── autoloads/           # global state — keep it tiny
 ├── docs/
 │   ├── DESIGN.md        # scope, milestones, decisions
-│   ├── ROADMAP.md       # what each piece means, how it is built
-│   └── TODO.md          # what is left, in order
+│   └── ROADMAP.md       # what each piece means, how it is built
 ├── scenes/              # one folder per feature
 │   ├── player/
 │   │   ├── player.gd    # script beside its scene
@@ -155,7 +154,8 @@ project/
 ├── CLAUDE.md            # agent instructions
 ├── LICENSE              # project license
 ├── project.godot        # project settings
-└── README.md            # project documentation
+├── README.md            # project documentation
+└── TODO.md              # what is left, in order
 ```
 
 Commit `*.import` and `*.uid` files: they belong to the project, not to the cache.

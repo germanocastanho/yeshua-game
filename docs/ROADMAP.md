@@ -1,6 +1,6 @@
 # Roadmap
 
-What each piece of the game means in the story, and how a piece is built. Scope, sources, and milestones live in [DESIGN.md](DESIGN.md); the order and the status of the pieces live in [TODO.md](TODO.md).
+What each piece of the game means in the story, and how a piece is built. Scope, sources, and milestones live in [DESIGN.md](DESIGN.md); the order and the status of the pieces live in [TODO.md](../TODO.md).
 
 ## How a piece is built
 

@@ -1,54 +1,34 @@
 # TODO
 
-What is left to do, in what order, and whose turn it is. The order is fixed; there are no dates. What the game is lives in [DESIGN.md](DESIGN.md); what each piece means and how a piece is built live in [ROADMAP.md](ROADMAP.md).
+What is left to do, in what order, and whose turn it is. The order is fixed; there are no dates. What the game is lives in [DESIGN.md](docs/DESIGN.md); what each piece means and how a piece is built live in [ROADMAP.md](docs/ROADMAP.md).
 
 This file changes in the same commit as the piece it describes.
 
-## Now: the door of light
+## Now: `playtest-002`
 
-**Milestone 2. Turn: author. Built, waiting for the verdict.**
+**Milestone 2. Turn: Claude. The author approved the release on 2026-12-31.**
 
-- **Story:** the New Jerusalem, the map alight (Rev 21).
-- **Action:** the player touches the door.
-- **Screen:** the darkness lifts from the whole room, there is a moment to look at it, and only then does the gold cover the screen with the message.
-- **Question for the author:** did it feel like an ending, or only like a notice that the test is over?
-
-Steps:
-
-- [x] Lift the darkness before the message
-- [x] Test the order: light first, message second
-- [x] Open `scripts/play_piece.tscn` right before the door
-- [ ] Author plays it and gives a verdict
+- [ ] Name the gamepad button in the gift hint
+- [ ] Bring into the repository the script that builds for Windows and the robot that plays the build
+- [ ] Build it, and let the robot play the whole route
+- [ ] Publish it as `yeshua-win.zip`
+- [ ] Update the public guide, which still describes milestone 1
 
 ## Next
 
-Each piece starts only when the condition in the last column is met.
-
 | # | Piece | Turn | Starts when |
 | --- | --- | --- | --- |
-| 1 | Build `playtest-002` | Claude | The door is approved |
-| 2 | Publish `playtest-002` | Author says when | The build is checked |
-| 3 | Sessions with three testers | Author | The release is public |
-| 4 | Milestone 3 | Both | Milestones 1 and 2 pass |
+| 1 | Sessions with three testers | Author | `playtest-002` is public |
+| 2 | Milestone 3, one piece at a time | Claude builds, the author judges | `playtest-002` is public |
 
-### 1. Build `playtest-002`
+Milestone 3 starts before the sessions by the author's decision (2026-12-31). The risk is small, because casting out does not depend on losing the gifts: if the sessions show that the loss puts people off, Acts III to V change and milestone 3 stays.
 
-- [ ] Bring the robot that plays the Windows build into the repository
-- [ ] Name the gamepad button in the gift hint
-- [ ] Export for Windows and let the robot play the whole route
-- [ ] Update the public guide, which still describes milestone 1
+### 1. Sessions with three testers
 
-### 2. Publish `playtest-002`
-
-- [ ] Author approves the release
-- [ ] Upload it as `yeshua-win.zip`
-
-### 3. Sessions with three testers
-
-- [ ] Run the sessions with the script and the table in [PLAYTEST.md](PLAYTEST.md)
+- [ ] Run the sessions with the script and the table in [PLAYTEST.md](docs/PLAYTEST.md)
 - [ ] Decide whether milestones 1 and 2 pass, by the criteria in that file
 
-### 4. Milestone 3: casting out
+### 2. Milestone 3: casting out
 
 One piece at a time, in a test room of its own, still without art:
 
@@ -67,7 +47,7 @@ One piece at a time, in a test room of its own, still without art:
 | Where is Word obtained in the vertical slice? | Start the slice with Word already active, since the Jordan is not one of its three episodes | Milestone 4 |
 | How does the screen show more than one gift? | Decide with the first version of Word on screen | Milestone 3, Word |
 
-Mk 9:14-29 is not in the episode table of [DESIGN.md](DESIGN.md). Choosing that spirit means adding it.
+Mk 9:14-29 is not in the episode table of [DESIGN.md](docs/DESIGN.md). Choosing that spirit means adding it.
 
 ## Known gaps
 
@@ -96,5 +76,6 @@ Broken into pieces only when the previous milestone passes.
 | Rise with the wind | 2 | Approved, 2026-12-30 |
 | Dark map, new passages | 2 | Approved, 2026-12-30 |
 | The loss: the cyan goes to the block | 2 | Approved, 2026-12-31 |
+| Door of light: the darkness lifts before the message | 2 | Approved, 2026-12-31 |
 
 Milestones 1 and 2 themselves are still open: they pass with testers, not with the author.

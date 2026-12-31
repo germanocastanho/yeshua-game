@@ -315,4 +315,4 @@ The first row defines all the others: without the loss of the gifts, Acts III to
 
 ### Open
 
-Listed in [TODO.md](TODO.md#decisions-for-the-author), next to what each one blocks.
+Listed in [TODO.md](../TODO.md#decisions-for-the-author), next to what each one blocks.
