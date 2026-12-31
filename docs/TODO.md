@@ -6,7 +6,7 @@ This file changes in the same commit as the piece it describes.
 
 ## Now: the door of light
 
-**Milestone 2. Turn: Claude.**
+**Milestone 2. Turn: author. Built, waiting for the verdict.**
 
 - **Story:** the New Jerusalem, the map alight (Rev 21).
 - **Action:** the player touches the door.
@@ -15,9 +15,9 @@ This file changes in the same commit as the piece it describes.
 
 Steps:
 
-- [ ] Lift the darkness before the message
-- [ ] Test the order: light first, message second
-- [ ] Open `scripts/play_piece.tscn` right before the door
+- [x] Lift the darkness before the message
+- [x] Test the order: light first, message second
+- [x] Open `scripts/play_piece.tscn` right before the door
 - [ ] Author plays it and gives a verdict
 
 ## Next

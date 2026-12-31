@@ -20,6 +20,12 @@ func _ready() -> void:
 	add_module("RoomTransitions.gd")
 
 
+func lift_darkness(duration: float) -> void:
+	var tween: Tween = create_tween().set_parallel()
+	tween.tween_property(_darkness, "color", Color.WHITE, duration)
+	tween.tween_property(_player.light, "energy", 0.0, duration)
+
+
 func _on_room_loaded() -> void:
 	var camera: Camera2D = _player.camera
 	var room: MetroidvaniaSystem.RoomInstance = MetSys.get_current_room_instance()

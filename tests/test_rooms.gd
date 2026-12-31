@@ -60,7 +60,7 @@ func test_full_route() -> void:
 	assert_true(await _jump_over_the_pit(), "over the pit")
 	assert_true(await _walk_to("start", 28.0, true), "back to the first wall")
 	assert_false(Gifts.has(Gifts.Gift.CALM_STORM))
-	await wait_physics_frames(150)
+	await wait_physics_frames(360)
 	var ending: ColorRect = _game.map.get_node("After/Finish/Overlay/Ending")
 	assert_eq(ending.modulate.a, 1.0)
 	assert_string_contains(tr((ending.get_node("Message") as Label).text), "Fim")

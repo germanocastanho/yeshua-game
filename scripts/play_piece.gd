@@ -4,6 +4,5 @@ extends "res://scenes/game/game.gd"
 
 
 func _ready() -> void:
+	World.state = World.State.AFTER
 	super()
-	MetSys.save_data.stored_objects[&"gift/./GiftPickup"] = true
-	Gifts.add(Gifts.Gift.CALM_STORM)

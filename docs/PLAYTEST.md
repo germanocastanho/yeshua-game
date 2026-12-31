@@ -67,7 +67,7 @@ The map is dark, and the dark slab that each room showed before is gone.
 | Hub | Floor, next to End | Top of the shaft | Yes |
 | End | Wall behind the block | Chamber that returns the gift | No |
 | Climb | East wall, at the top | Tunnel to the shaft | No |
-| Start | Wall behind the starting point | Door of light, which ends the test | Yes |
+| Start | Wall behind the starting point | Door of light: the darkness lifts from the room, then the test ends | Yes |
 
 Every room can be reached without the gift.
 
@@ -102,6 +102,7 @@ Ask at the end: "When did you feel like stopping?"
 | `push` of Wind in Gift | (220, 0) | `scenes/rooms/gift.tscn` |
 | `push` of Updraft in Gift and Hub | (0, -160) | `scenes/rooms/gift.tscn`, `scenes/rooms/hub.tscn` |
 | `transfer_time` of the loss | 1 s | `scenes/gift/gift_loss.tscn` |
+| `lift_time`, `look_time`, and `fade_time` of the door | 2 s, 1.5 s, and 2 s | `scenes/finish/finish.tscn` |
 | `burial_time` and `fade_time` | 3 s and 0.5 s | `scenes/game/game.tscn` |
 | `color` of Darkness | (0.3, 0.3, 0.38) | `scenes/game/game.tscn` |
 | `energy` of the lights | 3 in passages, 1 on the player | `scenes/light/light.tscn`, `scenes/player/player.tscn` |

@@ -5,7 +5,7 @@
 
 [node name="Game" instance=ExtResource("1")]
 script = ExtResource("2")
-first_room = "res://scenes/rooms/end.tscn"
+first_room = "res://scenes/rooms/start.tscn"
 
 [node name="Player" parent="." index="2"]
-position = Vector2(40, 144)
+position = Vector2(290, 144)
