@@ -4,21 +4,23 @@ What is left to do, in what order, and whose turn it is. The order is fixed; the
 
 This file changes in the same commit as the piece it describes.
 
-## Now: Word
+## Now: First spirit
 
-**Milestone 3. Turn: author. Built, waiting for the verdict.**
+**Milestone 3. Turn: Claude.**
 
-- **Story:** his voice is what casts out a spirit (Mk 1:25).
-- **Action:** a button of its own (J, or X on the gamepad) makes the voice strike to the side the player last moved to.
-- **Screen:** white waves leave his mouth, and a target that stands still flashes and recoils when they hit it.
-- **Question for the author:** did the voice come out at once and reach as far as you expected?
+- **Story:** in the synagogue of Capernaum, a spirit cries out through the man it occupies (Mk 1:23-24). The first order it hears is to be silent (Mk 1:25).
+- **Action:** jump over the shout, get close, and use the voice to silence the one who shouts.
+- **Screen:** red swells inside the man like a breath, then leaves him as a wave that crosses the room. The voice takes the breath away.
+- **Question for the author:** was there time to notice the shout and escape it?
+
+Not in this piece: freeing the man, and being hurt by the shout. Both come next.
 
 Steps:
 
-- [x] Word as a gift, with its own button and its own sign on the body
-- [x] The burst of voice, which strikes each target once
-- [x] A practice room apart from the five rooms, with targets that stand still
-- [x] Open `scripts/play_piece.tscn` in the practice room
+- [ ] The man, with the spirit inside him
+- [ ] The breath that announces the shout, and the wave that crosses the room
+- [ ] The voice takes the breath away
+- [ ] The practice room, with the man in place of the targets
 - [ ] Author plays it and gives a verdict
 
 ## Next
@@ -26,7 +28,7 @@ Steps:
 | # | Piece | Turn | Starts when |
 | --- | --- | --- | --- |
 | 1 | Sessions with three testers | Author | Now: [`playtest-002`](https://github.com/germanocastanho/yeshua-game/releases/tag/playtest-002) is public |
-| 2 | Rest of milestone 3 | Claude builds, the author judges | Word is approved |
+| 2 | Rest of milestone 3 | Claude builds, the author judges | First spirit is approved |
 
 Milestone 3 started before the sessions by the author's decision (2026-12-31). The risk is small, because casting out does not depend on losing the gifts: if the sessions show that the loss puts people off, Acts III to V change and milestone 3 stays.
 
@@ -39,7 +41,6 @@ Milestone 3 started before the sessions by the author's decision (2026-12-31). T
 
 One piece at a time, still without art:
 
-- [ ] **First spirit:** the one that shouts in Capernaum (Mk 1:23-26) and attacks from afar
 - [ ] **Release:** the spirit leaves and the person goes free
 - [ ] **Being hit:** what happens to the player
 - [ ] **Held Word:** holding the button extends the range
@@ -51,7 +52,7 @@ One piece at a time, still without art:
 | Decision | Recommendation | Blocks |
 | --- | --- | --- |
 | Where is Word obtained in the vertical slice? | Start the slice with Word already active, since the Jordan is not one of its three episodes | Milestone 4 |
-| How does the screen show more than one gift? | Each gift has its own sign on the body, as built with Word: Calm the Storm colors it, Word gives it a mouth | Milestone 4 |
+| Does Word stay on J and X? The author may move it | Decide after both fights, when jumping and speaking overlap | Nothing |
 
 ## Known gaps
 
@@ -78,5 +79,6 @@ Broken into pieces only when the previous milestone passes.
 | The loss: the cyan goes to the block | 2 | Approved, 2026-12-31 |
 | Door of light: the darkness lifts before the message | 2 | Approved, 2026-12-31 |
 | `playtest-002`: Windows build played by a robot, public guide updated | 2 | Published, 2026-12-31 |
+| Word: a burst of voice on its own button, with a mouth as its sign | 3 | Approved, 2026-12-31 |
 
 Milestones 1 and 2 themselves are still open: they pass with testers, not with the author.
