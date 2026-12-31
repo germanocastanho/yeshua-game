@@ -8,7 +8,7 @@ This file changes in the same commit as the piece it describes.
 
 **Milestone 2. Turn: Claude. The author approved the release on 2026-12-31.**
 
-- [ ] Name the gamepad button in the gift hint
+- [x] Name the gamepad button in the gift hint
 - [ ] Bring into the repository the script that builds for Windows and the robot that plays the build
 - [ ] Build it, and let the robot play the whole route
 - [ ] Publish it as `yeshua-win.zip`
@@ -51,7 +51,6 @@ One piece at a time, in a test room of its own, still without art:
 | Gap | Consequence | Solved in |
 | --- | --- | --- |
 | The public build only has milestone 1 | Testers cannot play the inversion | `playtest-002` |
-| The gift hint only names the E key | A tester with a gamepad gets the wrong button | `playtest-002` |
 | The robot that checks the Windows build is not in the repository | It can be lost | `playtest-002` |
 | Never run on a real Windows machine or with a physical gamepad since milestone 2 | A failure would show up during a session | Sessions |
 | The code assumes a single gift: player color and button belong to Calm the Storm | Word needs its own button and another color rule | Milestone 3, Word |
