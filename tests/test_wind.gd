@@ -28,7 +28,8 @@ func before_each() -> void:
 
 func after_each() -> void:
 	Gifts.remove(Gifts.Gift.CALM_STORM)
-	for action: String in ["move_right", "jump", "use_gift"]:
+	Gifts.remove(Gifts.Gift.WORD)
+	for action: String in ["move_right", "jump", "use_gift", "speak"]:
 		Input.action_release(action)
 
 
@@ -38,6 +39,13 @@ func test_wind_stops_a_jumping_player() -> void:
 
 func test_button_without_gift_does_nothing() -> void:
 	Input.action_press("use_gift")
+	assert_lt(await _farthest_x_while_jumping(), WIND_START + 32.0)
+
+
+func test_word_does_not_silence_the_wind() -> void:
+	Gifts.add(Gifts.Gift.WORD)
+	Input.action_press("use_gift")
+	Input.action_press("speak")
 	assert_lt(await _farthest_x_while_jumping(), WIND_START + 32.0)
 
 

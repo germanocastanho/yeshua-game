@@ -2,7 +2,7 @@ extends Node
 
 signal changed
 
-enum Gift { CALM_STORM }
+enum Gift { CALM_STORM, WORD }
 
 var _active: Array[Gift] = []
 

@@ -32,5 +32,16 @@ The wind is the sky. What changes is how it answers Yeshua:
 
 ### Colors
 
-- **Cyan:** the gift and the wind
+- **Cyan:** Calm the Storm and the wind
 - **Yellow:** an open way
+- **White:** Yeshua and his voice
+
+## Casting out
+
+Nobody is killed: the spirit leaves and the person goes free. The fight is built in a practice room, which is not a place in the story.
+
+| In the game | In the story |
+| --- | --- |
+| The voice strikes what stands in front of him | With one order he silences the spirit and drives it out (Mk 1:25) |
+
+Each gift has its own sign on the body, so that the Passion can take them away one by one: Calm the Storm colors it, Word gives it a mouth.

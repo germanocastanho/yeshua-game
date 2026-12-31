@@ -12,7 +12,8 @@ func after_each() -> void:
 	_release()
 	if is_instance_valid(_game):
 		_game.free()
-	Gifts.remove(Gifts.Gift.CALM_STORM)
+	for gift: Gifts.Gift in Gifts.Gift.values():
+		Gifts.remove(gift)
 	World.state = World.State.BEFORE
 
 
@@ -34,7 +35,7 @@ func _room() -> String:
 
 
 func _release() -> void:
-	for action: String in ["move_left", "move_right", "jump", "use_gift"]:
+	for action: String in ["move_left", "move_right", "jump", "use_gift", "speak"]:
 		Input.action_release(action)
 
 

@@ -13,6 +13,7 @@ var wind: Vector2 = Vector2.ZERO
 @onready var body: ColorRect = $Body
 @onready var camera: Camera2D = $Camera
 @onready var light: PointLight2D = $Light
+@onready var _word: Word = $Word
 
 
 func _ready() -> void:
@@ -32,6 +33,10 @@ func _physics_process(delta: float) -> void:
 		velocity.y = -jump_speed
 	move_and_slide()
 
+	if direction != 0.0:
+		_word.face(signf(direction))
+	if Input.is_action_just_pressed("speak") and Gifts.has(Gifts.Gift.WORD):
+		_word.speak()
 	if Input.is_action_just_pressed("use_gift") and Gifts.has(Gifts.Gift.CALM_STORM):
 		get_tree().call_group("winds", "silence")
 

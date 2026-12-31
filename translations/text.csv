@@ -2,3 +2,5 @@ keys,pt_BR
 HINT_CALM_STORM,"Para cessar a tormenta, pressione 'E'"
 HINT_CALM_STORM_GAMEPAD,"Para cessar a tormenta, pressione 'E'\n(no controle, 'B')"
 PLAYTEST_END,Fim do teste. Obrigado por jogar.
+HINT_WORD,"Para erguer a voz, pressione 'J'"
+HINT_WORD_GAMEPAD,"Para erguer a voz, pressione 'J'\n(no controle, 'X')"

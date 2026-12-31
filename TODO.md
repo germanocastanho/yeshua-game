@@ -6,19 +6,19 @@ This file changes in the same commit as the piece it describes.
 
 ## Now: Word
 
-**Milestone 3. Turn: Claude.**
+**Milestone 3. Turn: author. Built, waiting for the verdict.**
 
 - **Story:** his voice is what casts out a spirit (Mk 1:25).
-- **Action:** a button of its own makes the voice strike to the side the player last moved to.
+- **Action:** a button of its own (J, or X on the gamepad) makes the voice strike to the side the player last moved to.
 - **Screen:** white waves leave his mouth, and a target that stands still flashes and recoils when they hit it.
 - **Question for the author:** did the voice come out at once and reach as far as you expected?
 
 Steps:
 
-- [ ] Word as a gift, with its own button and its own sign on the body
-- [ ] The burst of voice, which strikes each target once
-- [ ] A practice room apart from the five rooms, with targets that stand still
-- [ ] Open `scripts/play_piece.tscn` in the practice room
+- [x] Word as a gift, with its own button and its own sign on the body
+- [x] The burst of voice, which strikes each target once
+- [x] A practice room apart from the five rooms, with targets that stand still
+- [x] Open `scripts/play_piece.tscn` in the practice room
 - [ ] Author plays it and gives a verdict
 
 ## Next
@@ -51,14 +51,13 @@ One piece at a time, still without art:
 | Decision | Recommendation | Blocks |
 | --- | --- | --- |
 | Where is Word obtained in the vertical slice? | Start the slice with Word already active, since the Jordan is not one of its three episodes | Milestone 4 |
-| How does the screen show more than one gift? | Decide with the first version of Word on screen | Milestone 3, Word |
+| How does the screen show more than one gift? | Each gift has its own sign on the body, as built with Word: Calm the Storm colors it, Word gives it a mouth | Milestone 4 |
 
 ## Known gaps
 
 | Gap | Consequence | Solved in |
 | --- | --- | --- |
 | Never run on a real Windows machine or with a physical gamepad since milestone 2 | A failure would show up during a session | Sessions |
-| The code assumes a single gift: player color and button belong to Calm the Storm | Word needs its own button and another color rule | Milestone 3, Word |
 
 ## Later
 

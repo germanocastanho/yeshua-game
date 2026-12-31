@@ -40,6 +40,12 @@ func test_after_with_the_gift() -> void:
 	await _play_everywhere(World.State.AFTER, true)
 
 
+func test_practice_with_word() -> void:
+	await _start_in("practice", Vector2(136.0, 100.0))
+	Gifts.add(Gifts.Gift.WORD)
+	assert_eq(await _play_at_random(), "")
+
+
 func _play_everywhere(state: World.State, gifted: bool) -> void:
 	for room: String in SPOTS:
 		World.state = state
@@ -78,3 +84,5 @@ func _press_at_random() -> void:
 		Input.action_press("jump")
 	if _random.randf() < 0.1:
 		Input.action_press("use_gift")
+	if _random.randf() < 0.3:
+		Input.action_press("speak")
